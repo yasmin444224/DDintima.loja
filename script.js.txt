@@ -1,0 +1,28 @@
+// script.js — DD Íntima 💕
+
+// Quando a página carregar completamente
+document.addEventListener("DOMContentLoaded", function() {
+
+  // Exemplo: mostrar uma mensagem de boas-vindas no console
+  console.log("Bem-vinda à DD Íntima! 💖");
+
+  // Menu mobile (caso tenha botão de menu)
+  const menuBtn = document.querySelector(".menu-btn");
+  const nav = document.querySelector(".nav-links");
+
+  if (menuBtn && nav) {
+    menuBtn.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+  }
+
+  // Exemplo: alerta ao clicar em um botão de compra
+  const buyButtons = document.querySelectorAll(".btn-buy");
+
+  buyButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      alert("Produto adicionado ao carrinho! 🛍️");
+    });
+  });
+
+});

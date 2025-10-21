@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DD Íntima - Moda Íntima</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>DD Íntima</h1>
+    <nav>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="banner">
+    <h2>Conforto, estilo e confiança em cada detalhe 💕</h2>
+    <p>Conheça nossa coleção exclusiva de moda íntima.</p>
+    <button onclick="rolarParaProdutos()">Ver produtos</button>
+  </section>
+
+  <section id="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="grade-produtos">
+      <div class="produto">
+        <img src="https://via.placeholder.com/200" alt="Conjunto de renda" />
+        <h3>Conjunto de Renda</h3>
+        <p>R$ 89,90</p>
+        <button>Comprar</button>
+      </div>
+      <div class="produto">
+        <img src="https://via.placeholder.com/200" alt="Sutiã sem bojo" />
+        <h3>Sutiã sem Bojo</h3>
+        <p>R$ 59,90</p>
+        <button>Comprar</button>
+      </div>
+      <div class="produto">
+        <img src="https://via.placeholder.com/200" alt="Calcinha Confort" />
+        <h3>Calcinha Confort</h3>
+        <p>R$ 29,90</p>
+        <button>Comprar</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre a DD Íntima</h2>
+    <p>
+      Somos uma loja especializada em moda íntima feminina, oferecendo conforto e elegância.
+      Nosso objetivo é fazer você se sentir bem todos os dias, com peças que valorizam a sua beleza natural.
+    </p>
+  </section>
+
+  <footer id="contato">
+    <h3>Fale conosco</h3>
+    <p>Instagram: <a href="https://instagram.com/ddintima" target="_blank">@ddintima</a></p>
+    <p>WhatsApp: (11) 99999-9999</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
